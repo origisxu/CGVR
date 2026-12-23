@@ -1,0 +1,8 @@
+﻿[OK] sphere30x20.obj        V=  651 F=  600 Tri=  1140 closed=True vol=4.132636
+[OK] sphere60x40.obj        V= 2501 F= 2400 Tri=  4680 closed=True vol=4.174694
+[OK] sphere120x60.obj       V= 7381 F= 7200 Tri= 14160 closed=True vol=4.184008
+[OK] cylinder32x1.obj       V=   68 F=   96 Tri=   128 closed=True vol=3.121445
+[OK] cylinder48x1.obj       V=  100 F=  144 Tri=   192 closed=True vol=3.132629
+[OK] cylinder64x8.obj       V=  587 F=  640 Tri=  1152 closed=True vol=3.136548
+
+已同步 6 个 OBJ 到 Unity: F:\woekplace\CGVR-Lab\unity\HanoiOfStars\Assets\Resources\Models

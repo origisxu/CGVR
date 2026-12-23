@@ -1,0 +1,23 @@
+﻿python.exe : test_alias (test_mesh_lib.TestCylinderMesh.test_alias) ... ok
+所在位置 行:4 字符: 1
++ & ".\.venv\Scripts\python.exe" -m unittest discover -s tests -v 2>&1  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_alias (tes...t_alias) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_counts (test_mesh_lib.TestCylinderMesh.test_counts) ... ok
+test_geometry (test_mesh_lib.TestCylinderMesh.test_geometry) ... ok
+test_missing_file (test_mesh_lib.TestReadMesh.test_missing_file) ... ok
+test_negative_indices_and_polygons (test_mesh_lib.TestReadMesh.test_negative_indices_and_polygons) ... ok
+test_roundtrip (test_mesh_lib.TestReadMesh.test_roundtrip) ... ok
+test_triangulate_and_center (test_mesh_lib.TestReadMesh.test_triangulate_and_center) ... ok
+test_closed_and_outward (test_mesh_lib.TestSphereMesh.test_closed_and_outward) ... ok
+test_counts_and_file_name (test_mesh_lib.TestSphereMesh.test_counts_and_file_name) ... ok
+test_invalid_params (test_mesh_lib.TestSphereMesh.test_invalid_params) ... ok
+test_radius_and_axis (test_mesh_lib.TestSphereMesh.test_radius_and_axis) ... ok
+test_uv_range (test_mesh_lib.TestSphereMesh.test_uv_range) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.171s
+
+OK

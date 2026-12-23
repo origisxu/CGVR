@@ -1,0 +1,28 @@
+# Python 虚拟环境与缓存（可用 requirements.txt 重建）
+python（模型演示）/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Unity 导入缓存、运行日志与临时文件（打开工程会自动重建）
+unity（汉诺塔）/HanoiOfStars/[Ll]ibrary/
+unity（汉诺塔）/HanoiOfStars/[Tt]emp/
+unity（汉诺塔）/HanoiOfStars/[Ll]ogs/
+unity（汉诺塔）/HanoiOfStars/[Oo]bj/
+unity（汉诺塔）/HanoiOfStars/UserSettings/
+unity（汉诺塔）/HanoiOfStars/.vs/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 系统 / 编辑器临时文件
+.DS_Store
+Thumbs.db
+*.swp

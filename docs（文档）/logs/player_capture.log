@@ -1,0 +1,59 @@
+Mono path[0] = 'F:/woekplace/CGVR-Lab/unity/HanoiOfStars/Build/StarHanoi_Data/Managed'
+Mono config path = 'F:/woekplace/CGVR-Lab/unity/HanoiOfStars/Build/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.10f1 (40e81493c67d)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path F:/woekplace/CGVR-Lab/unity/HanoiOfStars/Build/StarHanoi_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4060 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.16.1062
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7956 MB
+[D3D12 Device Filter] Processor Count: 20
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:          NVIDIA
+    VRAM:            7956 MB
+    App VRAM Budget: 7188 MB
+    Driver:          32.0.16.1062
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.005 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+<RI> Input initialized.
+UnloadTime: 0.775900 ms
+[ScreenshotRunner] 开始自动演示，输出目录 F:\woekplace\CGVR-Lab\unity\shots
+[ScreenshotRunner] 已保存 F:\woekplace\CGVR-Lab\unity\shots\01_intro.png
+[ScreenshotRunner] 已保存 F:\woekplace\CGVR-Lab\unity\shots\02_board.png
+[ScreenshotRunner] 已保存 F:\woekplace\CGVR-Lab\unity\shots\03_hint.png
+[ScreenshotRunner] 已保存 F:\woekplace\CGVR-Lab\unity\shots\04_pause.png
+[ScreenshotRunner] 已保存 F:\woekplace\CGVR-Lab\unity\shots\05_rules.png
+[ScreenshotRunner] 求解 7 步，状态 Playing
+[ScreenshotRunner] 第 0 步 0->2, state=Playing, busy=False
+[ScreenshotRunner] 第 1 步 0->1, state=Playing, busy=False
+[ScreenshotRunner] 第 2 步 2->1, state=Playing, busy=False
+[ScreenshotRunner] 第 3 步 0->2, state=Playing, busy=False
+[ScreenshotRunner] 第 4 步 1->0, state=Playing, busy=False
+[ScreenshotRunner] 第 5 步 1->2, state=Playing, busy=False
+[ScreenshotRunner] 第 6 步 0->2, state=Playing, busy=False
+[ScreenshotRunner] 结束: state=Won, moves=7, solved=True
+[ScreenshotRunner] 已保存 F:\woekplace\CGVR-Lab\unity\shots\06_win.png
+[ScreenshotRunner] 已保存 F:\woekplace\CGVR-Lab\unity\shots\07_gate.png
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed

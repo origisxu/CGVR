@@ -1,0 +1,55 @@
+Mono path[0] = 'F:/woekplace/CGVR-Lab/unity/HanoiOfStars/Build/StarHanoi_Data/Managed'
+Mono config path = 'F:/woekplace/CGVR-Lab/unity/HanoiOfStars/Build/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.10f1 (40e81493c67d)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path F:/woekplace/CGVR-Lab/unity/HanoiOfStars/Build/StarHanoi_Data/UnitySubsystems
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4060 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.16.1062
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7956 MB
+[D3D12 Device Filter] Processor Count: 20
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:          NVIDIA
+    VRAM:            7956 MB
+    App VRAM Budget: 7188 MB
+    Driver:          32.0.16.1062
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.005 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+<RI> Initializing input.
+<RI> Input initialized.
+UnloadTime: 1.337000 ms
+[IT] PASS RaycastPillar0 hit=Pillar_1, index=0
+[IT] PASS RaycastPillar1 hit=Pillar_2, index=1
+[IT] PASS RaycastPillar2 hit=Pillar_3, index=2
+[IT] PASS FindHintButton 
+[IT] PASS HintSelectsSource selected=0
+[IT] PASS SelectPegA selected=0
+[IT] PASS MoveCount moves=1
+[IT] PASS DiskOnPegC count=1
+[IT] PASS EmptyPegRejected selected=-1
+[IT] PASS Pause state=Paused
+[IT] PASS Resume state=Playing
+[IT] PASS StarRating 
+[IT] RESULT pass=12 fail=0
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed

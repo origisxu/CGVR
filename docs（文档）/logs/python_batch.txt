@@ -1,0 +1,8 @@
+﻿[shot] F:\woekplace\CGVR-Lab\python\shots\report\mode1_wireframe.png
+[shot] F:\woekplace\CGVR-Lab\python\shots\report\mode2_hidden_line.png
+[shot] F:\woekplace\CGVR-Lab\python\shots\report\mode3_flat.png
+[shot] F:\woekplace\CGVR-Lab\python\shots\report\mode4_smooth.png
+[shot] F:\woekplace\CGVR-Lab\python\shots\report\mode5_realistic.png
+[shot] F:\woekplace\CGVR-Lab\python\shots\report\menu_panel.png
+[shot] F:\woekplace\CGVR-Lab\python\shots\report\point_picking.png
+[shot] F:\woekplace\CGVR-Lab\python\shots\report\camera_front.png
